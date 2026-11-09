@@ -17,6 +17,7 @@ async function init(){
   renderProjects((projects||[]).filter(p=>p.visible!==false));
   buildNav();
   decorate();
+  initSpy();
   $('#year').textContent=new Date().getFullYear();
   $('#dlg-close').addEventListener('click',()=>dlg.close());
   dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
@@ -208,6 +209,18 @@ function decorate(){
     if(ghost[s.id]&&!s.querySelector('.ghost'))add('ghost sg',.3,ghost[s.id]);
     if(!s.querySelector('.dots'))add('dots',.45);
   });
+}
+function initSpy(){
+  const links=[...document.querySelectorAll('#links a')];
+  if(!links.length||!('IntersectionObserver' in window))return;
+  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    links.forEach(a=>{a.classList.remove('on');a.removeAttribute('aria-current')});
+    const a=map.get(e.target.id);
+    if(a){a.classList.add('on');a.setAttribute('aria-current','true')}
+  }),{rootMargin:'-45% 0px -50% 0px'});
+  map.forEach((a,id)=>{const s=document.getElementById(id);if(s)io.observe(s)});
 }
 
 function buildNav(){

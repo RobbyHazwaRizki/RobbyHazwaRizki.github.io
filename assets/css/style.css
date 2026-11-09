@@ -1,25 +1,28 @@
 /* ==========================================================
    Web Portofolio Robby Hazwarizki
-   Satu file, satu sumber: semua warna ada di token di bawah.
+   Satu aturan per elemen. Semua warna ada di token (bagian 1).
    Font: Nunito (judul), Poppins (isi), Menlo (label).
    Palet: Flip7 (teal, emas, koral, krem). Terang sebagai dasar.
    ========================================================== */
 
+/* ---------- 0. Font (dihosting sendiri) ---------- */
+@font-face{font-family:'Nunito';font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/nunito-800.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/poppins-400.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/poppins-700.woff2) format('woff2')}
+
 /* ---------- 1. Token ---------- */
 :root{
-  --iris:#2BA8A2;--iris-600:#1E8C86;--iris-50:#E8F6F5;
-  --gold:#FFD23F;--gold-d:#E6B800;--ink:#0b1a19;
+  --iris:#2BA8A2;--gold:#FFD23F;--gold-d:#E6B800;--ink:#0b1a19;
   --bg:#EFF8F7;--surface:#fff;--tint:#FFF8E7;
   --text:#17302f;--muted:#4a6361;--link:#176f6a;
   --bd:#cfe5e3;--bd2:#9fc9c6;--hov:#E8F6F5;
-  --band:#2BA8A2;--on-band:#0b1a19;--band-hov:rgba(255,255,255,.3);
-  --ly:#3CC4BD;--dot:#bfe6e3;--gs:#8ad6d1;
-  --d1:#8ad6d1;--d2:#FFD23F;--cd:#FFD23F;--sq:#EF6C4A;
-  --pdot:#f2e3b4;--pgs:#ecd9a0;--shot:#E8F6F5;
+  --on-band:#0b1a19;--band-hov:rgba(255,255,255,.3);
+  --ly:#3CC4BD;--dot:#bfe6e3;--gs:#8ad6d1;--pgs:#ecd9a0;
+  --d1:#8ad6d1;--d2:#FFD23F;--cd:#FFD23F;--sq:#EF6C4A;--shot:#E8F6F5;
   --o-dots:.7;--o-ring:.8;--o-ghost:1;
   --tg-bg:#E8F6F5;--tg-fg:#176f6a;--tg-bd:#bfe6e3;
   --ts-bg:#FFF3C4;--ts-fg:#7a5c00;--ts-bd:#FFE47A;
-  --sh:0 1px 2px rgba(0,0,0,.06);--sh2:0 4px 6px rgba(0,0,0,.1);
+  --sh:0 1px 2px rgba(0,0,0,.06);
   --glow:0 4px 20px rgba(43,168,162,.14);--glow2:0 10px 28px rgba(43,168,162,.22);
   --r:12px;
   --fh:'Nunito',system-ui,sans-serif;--fb:'Poppins',system-ui,sans-serif;--fm:Menlo,Consolas,monospace
@@ -27,15 +30,14 @@
 :root[data-theme=dark]{
   --bg:#0b1a19;--surface:#112423;--tint:#0e2120;
   --text:#eef8f7;--muted:#a9c4c2;--link:#3CC4BD;
-  --bd:#1e3f3d;--bd2:#2f6663;--hov:#16302f;--iris-50:#16302f;
-  --band:#0f2b2a;--on-band:#eef8f7;--band-hov:rgba(255,255,255,.08);
-  --ly:#3CC4BD;--dot:#3CC4BD;--gs:#1E8C86;
-  --d1:#1E8C86;--d2:#E6B800;--cd:#E6B800;--sq:#FFD23F;
-  --pdot:#1e3f3d;--pgs:#1e3f3d;--shot:#16302f;
+  --bd:#1e3f3d;--bd2:#2f6663;--hov:#16302f;
+  --on-band:#eef8f7;--band-hov:rgba(255,255,255,.08);
+  --ly:#3CC4BD;--dot:#3CC4BD;--gs:#1E8C86;--pgs:#1e3f3d;
+  --d1:#1E8C86;--d2:#E6B800;--cd:#E6B800;--sq:#FFD23F;--shot:#16302f;
   --o-dots:.22;--o-ring:.45;--o-ghost:.55;
   --tg-bg:#16302f;--tg-fg:#3CC4BD;--tg-bd:#1e3f3d;
   --ts-bg:#3a3210;--ts-fg:#FFE47A;--ts-bd:#5c4d10;
-  --sh:0 1px 2px rgba(0,0,0,.4);--sh2:0 4px 6px rgba(0,0,0,.5);
+  --sh:0 1px 2px rgba(0,0,0,.4);
   --glow:0 8px 24px rgba(0,0,0,.4);--glow2:0 12px 30px rgba(0,0,0,.5)
 }
 
@@ -64,10 +66,11 @@ section{padding:96px 0;position:relative;overflow:hidden}
 /* ---------- 3. Navbar dan footer ---------- */
 header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--bd)}
 .bar{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
-.brand{font:800 1.125rem var(--fh);color:var(--text);text-decoration:none;margin-right:auto;letter-spacing:-.01em}
+.brand{font:800 1.125rem var(--fh);color:var(--text);text-decoration:none;margin-right:auto;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 nav ul{display:flex;gap:2px;list-style:none;padding:0}
 nav a{padding:8px 12px;color:var(--muted);text-decoration:none;font-size:.9375rem;border-radius:8px;transition:color .2s ease,background .2s ease}
 nav a:hover{background:var(--hov);color:var(--text)}
+nav a.on{color:var(--text);background:var(--hov);font-weight:600}
 #menu{display:none}
 footer{background:var(--bg);border-top:1px solid var(--bd);font-size:.875rem;color:var(--muted)}
 footer .bar{justify-content:space-between}
@@ -88,13 +91,18 @@ footer a:hover{color:var(--text)}
 button.chip{cursor:pointer;font-size:.8125rem;padding:6px 14px;color:var(--text);border-color:var(--bd2)}
 button.chip.on{background:var(--iris);color:var(--ink);border-color:var(--iris);font-weight:700}
 
-/* ---------- 5. Lapisan parallax ---------- */
+/* ---------- 5. Lapisan parallax (dipakai semua section) ---------- */
 .lyr{position:absolute;pointer-events:none;will-change:transform}
 .dots{inset:-30% -10%;background-image:radial-gradient(var(--dot) 1.5px,transparent 1.6px);background-size:28px 28px;opacity:var(--o-dots)}
 .ring{aspect-ratio:1;border:1px solid var(--ly);border-radius:50%;opacity:var(--o-ring)}
 .disc{aspect-ratio:1;border-radius:50%}
 .sq{aspect-ratio:1;border:1px solid var(--sq);rotate:18deg;opacity:.9}
 .ghost{font:800 clamp(7rem,26vw,22rem)/1 var(--fh);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px var(--gs);opacity:var(--o-ghost);white-space:nowrap;user-select:none}
+.ghost.sg,.ghost.pj{font-size:clamp(3rem,11vw,10rem);left:auto;right:4%;top:3%}
+.o1{width:clamp(70px,10vw,140px);background:var(--d1);right:8%;bottom:6%}
+.o2{width:clamp(50px,7vw,100px);background:var(--d2);left:4%;bottom:10%}
+.o3{width:clamp(160px,24vw,320px);right:-6%;bottom:-10%}
+.o4{width:clamp(140px,20vw,280px);left:-5%;top:-6%}
 
 /* ---------- 6. Hero ---------- */
 .hero{min-height:min(88vh,780px);display:flex;align-items:center;padding:128px 0 136px}
@@ -109,12 +117,11 @@ button.chip.on{background:var(--iris);color:var(--ink);border-color:var(--iris);
 /* ---------- 7. Tentang ---------- */
 #tentang{background:var(--bg)}
 #tentang p{font-size:1.0625rem;line-height:1.75}
-.t1{inset:-10% 62% -10% 0}
 .t2{width:clamp(180px,30vw,380px);right:-6%;top:8%}
 
 /* ---------- 8. Project ---------- */
-#project.tint{background-color:var(--surface);background-image:radial-gradient(var(--pdot) 1.4px,transparent 1.5px);background-size:30px 30px}
-#project .ghost.pj{right:-2%;top:2%;-webkit-text-stroke-color:var(--pgs)}
+#project{background:var(--surface)}
+.ghost.pj{-webkit-text-stroke-color:var(--pgs)}
 #project-list{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:28px}
 .card{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:24px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;transition:opacity .5s ease,translate .5s ease,transform .25s ease,border-color .2s ease,box-shadow .2s ease}
 .card p{color:var(--muted)}
@@ -127,29 +134,7 @@ button.chip.on{background:var(--iris);color:var(--ink);border-color:var(--iris);
 .info{padding:20px 24px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;flex:1;width:100%}
 .stat b{font:800 2.5rem var(--fh);line-height:1;letter-spacing:-.02em}
 
-/* ---------- 9. Kontak ---------- */
-#kontak{background:var(--tint);color:var(--on-band)}
-#kontak h2,#kontak p{color:var(--on-band)}
-#kontak .btn.alt{color:var(--on-band);border-color:var(--on-band)}
-#kontak .btn.alt:hover{background:var(--band-hov)}
-#kontak .ring{border-color:var(--on-band);opacity:.25}
-.c1{width:clamp(260px,40vw,520px);right:-8%;top:-20%}
-.c2{width:clamp(100px,16vw,200px);background:var(--cd);right:18%;bottom:-8%}
-
-/* ---------- 10. Jendela detail dan mini game ---------- */
-dialog{border:1px solid var(--bd);border-radius:var(--r);box-shadow:0 10px 30px rgba(0,0,0,.18);background:var(--surface);color:var(--text);padding:0;max-width:min(720px,92vw);max-height:90vh;overflow:auto;width:100%;margin:auto}
-dialog::backdrop{background:rgba(11,26,25,.6)}
-#dlg-close{position:absolute;right:12px;top:12px}
-.dlg-in{padding:56px 28px 28px;display:grid;gap:14px;justify-items:start}
-.gallery{display:grid;gap:12px;width:100%;max-height:50vh;overflow:auto}
-.gallery img{width:100%;border:1px solid var(--bd);border-radius:8px;display:block}
-.opt{font:400 1rem var(--fb);width:100%;text-align:left;padding:12px 16px;border:1px solid var(--bd2);border-radius:8px;background:var(--surface);color:var(--text);cursor:pointer;transition:background .2s ease}
-.opt:hover:not(:disabled){background:var(--hov)}
-.opt.ok{border:2px solid var(--iris);background:var(--hov)}
-.opt.no{border:2px dashed var(--bd2)}
-.fb{font-weight:700}
-
-/* Sedang dikerjakan */
+/* ---------- 9. Sedang dikerjakan ---------- */
 .now{list-style:none;padding:0 0 0 24px;position:relative;display:grid;gap:24px}
 .now::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--bd2)}
 .now li{position:relative;display:grid;gap:4px}
@@ -158,54 +143,61 @@ dialog::backdrop{background:rgba(11,26,25,.6)}
 .now .nb{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
 .now .nb p{flex:1 1 260px}
 .now .more{font-size:.875rem}
-/* Galeri */
-#galeri{background:var(--surface)}
-.gal-view{--gw:clamp(150px,22vw,260px);--gh:clamp(110px,15vw,180px);--gg:14px;margin-top:8px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
-.gal-view.drag{cursor:grabbing}
-.gal-track{position:relative;display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,var(--gh));grid-auto-columns:var(--gw);gap:var(--gg);width:max-content;will-change:transform}
-.gal-cell{padding:0;border:1px solid var(--bd);border-radius:12px;overflow:hidden;background:var(--shot);cursor:inherit;display:block}
-.gal-cell img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;transition:transform .4s ease}
-.gal-cell:hover img{transform:scale(1.05)}
-/* Lapisan seragam di setiap section */
-.t1{inset:-30% -10%}
-.ghost.sg,.ghost.pj{font-size:clamp(5rem,15vw,12rem)}
-.ghost.sg{right:-2%;top:2%}
-#kontak .ghost.sg{right:auto;left:-1%;top:auto;bottom:-4%}
-#project.tint{background-image:none}
-.gal-view{position:relative}
-.o1{width:clamp(70px,10vw,140px);background:var(--d1);right:8%;bottom:6%}
-.o2{width:clamp(50px,7vw,100px);background:var(--d2);left:4%;bottom:10%}
-.o3{width:clamp(160px,24vw,320px);right:-6%;bottom:-10%}
-.o4{width:clamp(140px,20vw,280px);left:-5%;top:-6%}
 
-/* Pengalaman kerja dengan kolom foto */
+/* ---------- 10. Pengalaman kerja ---------- */
 .exp.has-ph{display:grid;grid-template-columns:1fr minmax(200px,40%);gap:28px;align-items:start}
 .exp-t{display:flex;flex-direction:column;gap:10px}
 .exp-p{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
 .ph{padding:0;border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--shot);cursor:zoom-in;display:block}
 .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .3s ease}
 .ph:hover img{transform:scale(1.04)}
-.zoom{width:100%;border-radius:8px;display:block}
-@media (max-width:759px){.exp.has-ph{grid-template-columns:1fr}}
 
-/* ---------- 11. Reveal, responsif, reduced motion ---------- */
+/* ---------- 11. Galeri ---------- */
+#galeri{background:var(--surface)}
+.gal-view{--gw:clamp(150px,22vw,260px);--gh:clamp(110px,15vw,180px);--gg:14px;position:relative;margin-top:8px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
+.gal-view.drag{cursor:grabbing}
+.gal-track{position:relative;display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,var(--gh));grid-auto-columns:var(--gw);gap:var(--gg);width:max-content;will-change:transform}
+.gal-cell{padding:0;border:1px solid var(--bd);border-radius:12px;overflow:hidden;background:var(--shot);cursor:inherit;display:block}
+.gal-cell img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;transition:transform .4s ease}
+.gal-cell:hover img{transform:scale(1.05)}
+
+/* ---------- 12. Kontak ---------- */
+#kontak{background:var(--tint);color:var(--on-band)}
+#kontak h2,#kontak p{color:var(--on-band)}
+#kontak .btn.alt{color:var(--on-band);border-color:var(--on-band)}
+#kontak .btn.alt:hover{background:var(--band-hov)}
+#kontak .ring{border-color:var(--on-band);opacity:.25}
+.c1{width:clamp(260px,40vw,520px);right:-8%;top:-20%}
+.c2{width:clamp(100px,16vw,200px);background:var(--cd);right:18%;bottom:-8%}
+
+/* ---------- 13. Jendela detail, zoom foto, mini game ---------- */
+dialog{border:1px solid var(--bd);border-radius:var(--r);box-shadow:0 10px 30px rgba(0,0,0,.18);background:var(--surface);color:var(--text);padding:0;max-width:min(720px,92vw);max-height:90vh;overflow:auto;width:100%;margin:auto}
+dialog::backdrop{background:rgba(11,26,25,.6)}
+#dlg-close{position:absolute;right:12px;top:12px}
+.dlg-in{padding:56px 28px 28px;display:grid;gap:14px;justify-items:start}
+.gallery{display:grid;gap:12px;width:100%;max-height:50vh;overflow:auto}
+.gallery img{width:100%;border:1px solid var(--bd);border-radius:8px;display:block}
+.zoom{width:100%;border-radius:8px;display:block}
+.opt{font:400 1rem var(--fb);width:100%;text-align:left;padding:12px 16px;border:1px solid var(--bd2);border-radius:8px;background:var(--surface);color:var(--text);cursor:pointer;transition:background .2s ease}
+.opt:hover:not(:disabled){background:var(--hov)}
+.opt.ok{border:2px solid var(--iris);background:var(--hov)}
+.opt.no{border:2px dashed var(--bd2)}
+.fb{font-weight:700}
+
+/* ---------- 14. Reveal, responsif, reduced motion ---------- */
 .js .card:not(.in),.js [data-reveal]:not(.in){opacity:0;translate:0 8px}
-@media (max-width:759px){
-  section{padding:72px 0}
-  .hero{padding:88px 0 96px}
-  #menu{display:inline-block}
-  nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--bd)}
-  header.open nav{display:block}
-  nav ul{flex-direction:column;padding:12px 24px}
-}
-@media (prefers-reduced-motion:reduce){
-  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
-  .js .card:not(.in),.js [data-reveal]:not(.in){opacity:1;translate:none}
-}
-.brand{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 @media (max-width:899px){
   #menu{display:inline-block}
   nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--bd)}
   header.open nav{display:block}
   nav ul{flex-direction:column;padding:12px 24px}
+}
+@media (max-width:759px){
+  section{padding:72px 0}
+  .hero{padding:88px 0 96px}
+  .exp.has-ph{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .js .card:not(.in),.js [data-reveal]:not(.in){opacity:1;translate:none}
 }

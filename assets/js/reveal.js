@@ -8,12 +8,11 @@ function count(n){
 }
 export function initReveal(){
   const items=document.querySelectorAll('.card:not(.in),[data-reveal]');
-  if(reduce||!('IntersectionObserver' in window)){items.forEach(i=>i.classList.add('in'));return}
+  const show=t=>{t.classList.add('in');t.querySelectorAll('[data-count]').forEach(count)};
+  if(reduce||!('IntersectionObserver' in window)){items.forEach(show);return}
   const io=new IntersectionObserver(es=>es.forEach(e=>{
-    if(!e.isIntersecting)return;
-    e.target.classList.add('in');
-    e.target.querySelectorAll('[data-count]').forEach(count);
-    io.unobserve(e.target);
-  }),{threshold:.15});
+    if(!e.isIntersecting&&e.boundingClientRect.top>=0)return;
+    show(e.target);io.unobserve(e.target);
+  }),{threshold:.1});
   items.forEach(i=>io.observe(i));
 }
