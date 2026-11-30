@@ -38,6 +38,8 @@ export function initGallery({view,track,items,onOpen}){
     norm();apply();
   };
 
+  view.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')paused=true});
+  view.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!pressed)paused=false});
   view.addEventListener('pointerdown',e=>{
     if(e.pointerType==='mouse'&&e.button!==0)return;
     pressed=true;paused=true;vel=0;moved=0;vs=[];

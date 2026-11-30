@@ -1,9 +1,11 @@
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function count(n){
-  const to=+n.dataset.count;
-  if(reduce){n.textContent=to;return}
+  const m=String(n.dataset.count).match(/^(\D*)(\d+)(\D*)$/);
+  if(!m)return;
+  const [,pre,num,suf]=m,to=+num;
+  if(reduce){n.textContent=pre+to+suf;return}
   let s=null;
-  const step=t=>{s??=t;const p=Math.min((t-s)/900,1);n.textContent=Math.round(to*p);if(p<1)requestAnimationFrame(step)};
+  const step=t=>{s??=t;const p=Math.min((t-s)/900,1);n.textContent=pre+Math.round(to*p)+suf;if(p<1)requestAnimationFrame(step)};
   requestAnimationFrame(step);
 }
 export function initReveal(){

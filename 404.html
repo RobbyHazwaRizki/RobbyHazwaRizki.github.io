@@ -1,8 +1,55 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Halaman tidak ditemukan | Robby Hazwarizki</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head>
-<body><main><section class="hero"><div class="wrap">
-<h1>404</h1><p class="lead">Halaman yang kamu cari tidak ada atau sudah pindah.</p>
-<a class="btn" href="/">Kembali ke beranda</a>
-</div></section></main></body></html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halaman tidak ditemukan | Robby Hazwarizki Wijaya</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Halaman yang kamu cari tidak ditemukan. Kembali ke portofolio Robby Hazwarizki Wijaya.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js');try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">Robby Hazwarizki Wijaya</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <span class="lyr dots" data-speed=".45" aria-hidden="true"></span>
+    <span class="lyr ghost" data-speed=".5" data-origin="top" aria-hidden="true">404</span>
+    <span class="lyr ring h1r" data-speed=".35" data-origin="top" aria-hidden="true"></span>
+    <span class="lyr disc h2d" data-speed=".15" data-origin="top" aria-hidden="true"></span>
+    <span class="lyr disc h3d" data-speed="-.2" data-origin="top" aria-hidden="true"></span>
+    <span class="lyr sq h4s" data-speed="-.45" data-origin="top" aria-hidden="true"></span>
+    <div class="wrap">
+      <p class="mono">Error 404</p>
+      <h1>Halaman tidak ditemukan</h1>
+      <p class="lead">Alamat yang kamu buka tidak ada atau sudah dipindahkan. Kembali ke beranda, atau lihat project yang sedang kukerjakan.</p>
+      <p class="mono" id="path" hidden></p>
+      <div class="row">
+        <a class="btn" href="/">Kembali ke beranda</a>
+        <a class="btn alt" href="/#project">Lihat project</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap bar">
+    <span>&copy; <span id="year">2026</span> Robby Hazwarizki</span>
+    <a href="/">Beranda</a>
+  </div>
+</footer>
+<script type="module">
+import {initParallax} from '/assets/js/parallax.js';
+document.getElementById('year').textContent=new Date().getFullYear();
+const p=document.getElementById('path');
+if(location.pathname&&location.pathname!=='/404.html'){p.textContent='Alamat: '+location.pathname;p.hidden=false}
+initParallax();
+</script>
+</body>
+</html>

@@ -1,5 +1,27 @@
 [
-  { "q": "Planet mana yang paling dekat dengan Matahari?", "options": ["Merkurius", "Bumi", "Mars"], "answer": 0 },
-  { "q": "Bagian tumbuhan mana yang menyerap air dari tanah?", "options": ["Daun", "Akar", "Bunga"], "answer": 1 },
-  { "q": "Apa yang terjadi pada es saat mencair?", "options": ["Menjadi gas", "Tetap padat", "Berubah menjadi air"], "answer": 2 }
+  {
+    "q": "Planet mana yang paling dekat dengan Matahari?",
+    "options": ["Merkurius", "Venus", "Bumi", "Mars"],
+    "answer": 0
+  },
+  {
+    "q": "Bagian tumbuhan mana yang menyerap air dan mineral dari tanah?",
+    "options": ["Daun", "Akar", "Batang", "Bunga"],
+    "answer": 1
+  },
+  {
+    "q": "Apa yang terjadi pada es batu saat dipanaskan?",
+    "options": ["Menjadi gas langsung", "Tetap padat", "Mencair menjadi air", "Membeku lebih keras"],
+    "answer": 2
+  },
+  {
+    "q": "Hewan pemakan tumbuhan disebut...",
+    "options": ["Karnivora", "Omnivora", "Insektivora", "Herbivora"],
+    "answer": 3
+  },
+  {
+    "q": "Sumber energi cahaya dan panas terbesar bagi Bumi adalah...",
+    "options": ["Bulan", "Matahari", "Bintang jatuh", "Listrik"],
+    "answer": 1
+  }
 ]
