@@ -18,33 +18,47 @@
       "org": "PT Pelita Indonesia Djaya",
       "period": "2024 - 2025",
       "text": "Mengatur jumlah muatan pelanggan, termasuk penimbangan. Memastikan data penumpang sesuai dengan yang diinput dan memastikan kehadiran penumpang untuk keberangkatan.",
-      "photos": ["assets/img/experience/dcs-1.webp"]
+      "photos": ["assets/img/projects/porto pelni.jpeg"]
     },
     {
       "title": "Guru SD",
       "org": "SD Bina Siswa Jakarta Timur",
       "period": "2023 - 2024",
       "text": "Mengajar mata pelajaran tingkat sekolah dasar dengan pendekatan yang interaktif. Membimbing siswa dalam pengembangan kemampuan akademik, keterampilan dasar, serta pembentukan karakter. Menyusun rencana belajar, evaluasi, dan laporan perkembangan siswa secara berkala.",
-      "photos": ["assets/img/experience/guru-1.webp"]
+      "photos": ["assets/img/projects/porto guru.jpeg"]
     },
     {
       "title": "Pelatih Ekstrakurikuler",
       "org": "SD dan SMP",
       "period": "2023 - 2024",
       "text": "Membimbing dan melatih anggota kepramukaan dalam kegiatan kepemimpinan, kedisiplinan, dan kerja sama tim. Mengembangkan talenta berbakat sesuai dengan kelebihannya.",
-      "photos": ["assets/img/experience/pramuka-1.webp"]
+      "photos": ["assets/img/projects/porto pramuka.jpeg"]
     },
     {
       "title": "Staff",
       "org": "PT Servitama Aditama Mitra Karya",
       "period": "2022 - 2023",
       "text": "Mengelola dokumen administrasi dan memastikan kelengkapan berkas untuk mendukung kelancaran proses ekspor impor. Menginput data dari berkas klien menjadi data yang diajukan ke bea cukai dan pelabuhan. Membantu koordinasi data transaksi serta mendukung proses pengarsipan dan pelaporan secara sistematis.",
-      "photos": ["assets/img/experience/staff-1.webp"]
+      "photos": ["assets/img/projects/porto servitama.jpeg"]
     }
   ],
   "gallery": [
-    { "src": "assets/img/galeri/foto-1.webp", "alt": "Foto Robby" },
-    { "src": "assets/img/galeri/foto-2.webp", "alt": "Foto Robby" }
+    { "src": "assets/img/projects/1.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/2.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/3.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/4.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/5.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/6.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/7.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/8.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/9.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/10.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/11.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/12.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/13.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/14.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/15.jpeg", "alt": "Foto Robby" },
+    { "src": "assets/img/projects/16.jpeg", "alt": "Foto Robby" }
   ],
   "achievements": [],
   "stack": [],
