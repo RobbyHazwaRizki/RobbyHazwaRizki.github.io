@@ -1,0 +1,66 @@
+{
+  "name": "Robby Hazwarizki Wijaya",
+  "role": "EdTech Developer",
+  "tagline": "Information Systems Fresh Graduate, Uniting Educational Approaches with Information Systems Innovation.",
+  "about": "An innovative Fresh Graduate with experience in both educational and non-educational fields, with a track record in web application development and local network infrastructure. Combining technical skills (Full-stack Web Dev, Linux NAS/Server management) with prior experience as an educator to design user-centric digital solutions. Proven ability to lead projects from analysis to evaluation (System Usability Scale). Seeking an entry-level career opportunity in Information Technology to directly apply problem-solving and technical skills.",
+  "email": "robbyhazwarizky27@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/robby-hazwarizki-wijaya-0a7544432",
+  "github": "https://github.com/RobbyHazwaRizki",
+  "cv": "",
+  "sections": { "achievements": true, "now": true, "experience": true, "stack": false, "journey": false, "gallery": true },
+  "now": [
+    { "date": "Nov 2026", "tag": "Building", "text": "Polishing SAINTARA for release" },
+    { "date": "Nov 2026", "tag": "Learning", "text": "Building this portfolio website" }
+  ],
+  "experience": [
+    {
+      "title": "Departure Control System",
+      "org": "PT Pelita Indonesia Djaya",
+      "period": "2024 - 2025",
+      "text": "Managed passenger baggage loads, including weighing. Verified that passenger data matched system records and confirmed passenger attendance for departure.",
+      "photos": ["assets/img/projects/porto pelni.jpeg"]
+    },
+    {
+      "title": "Elementary School Teacher",
+      "org": "SD Bina Siswa East Jakarta",
+      "period": "2023 - 2024",
+      "text": "Taught elementary school subjects using an interactive approach. Guided students in developing academic abilities, basic skills, and character building. Prepared lesson plans, evaluations, and regular student progress reports.",
+      "photos": ["assets/img/projects/porto guru.jpeg"]
+    },
+    {
+      "title": "Extracurricular Coach",
+      "org": "Elementary & Junior High School",
+      "period": "2023 - 2024",
+      "text": "Guided and trained scouting members in leadership, discipline, and teamwork activities. Developed talented students according to their strengths.",
+      "photos": ["assets/img/projects/porto pramuka.jpeg"]
+    },
+    {
+      "title": "Staff",
+      "org": "PT Servitama Aditama Mitra Karya",
+      "period": "2022 - 2023",
+      "text": "Managed administrative documents and ensured file completeness to support smooth export-import processes. Entered client document data for submission to customs and port authorities. Assisted in transaction data coordination and supported systematic archiving and reporting.",
+      "photos": ["assets/img/projects/porto servitama.jpeg"]
+    }
+  ],
+  "gallery": [
+    { "src": "assets/img/projects/1.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/2.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/3.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/4.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/5.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/6.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/7.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/8.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/9.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/10.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/11.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/12.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/13.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/14.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/15.jpeg", "alt": "Photo of Robby" },
+    { "src": "assets/img/projects/16.jpeg", "alt": "Photo of Robby" }
+  ],
+  "achievements": [],
+  "stack": [],
+  "journey": []
+}

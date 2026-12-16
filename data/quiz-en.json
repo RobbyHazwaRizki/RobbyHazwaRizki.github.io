@@ -1,0 +1,27 @@
+[
+  {
+    "q": "Which planet is closest to the Sun?",
+    "options": ["Mercury", "Venus", "Earth", "Mars"],
+    "answer": 0
+  },
+  {
+    "q": "Which part of a plant absorbs water and minerals from the soil?",
+    "options": ["Leaf", "Root", "Stem", "Flower"],
+    "answer": 1
+  },
+  {
+    "q": "What happens to an ice cube when heated?",
+    "options": ["Turns directly into gas", "Stays solid", "Melts into water", "Freezes harder"],
+    "answer": 2
+  },
+  {
+    "q": "Animals that eat plants are called...",
+    "options": ["Carnivores", "Omnivores", "Insectivores", "Herbivores"],
+    "answer": 3
+  },
+  {
+    "q": "The largest source of light and heat energy for Earth is...",
+    "options": ["The Moon", "The Sun", "Shooting stars", "Electricity"],
+    "answer": 1
+  }
+]

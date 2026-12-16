@@ -225,3 +225,6 @@ dialog::backdrop{background:rgba(11,26,25,.6)}
   *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
   .js .card:not(.in),.js [data-reveal]:not(.in){opacity:1;translate:none}
 }
+
+.lang-switch{display:inline-flex;gap:4px;align-items:center}
+.lang-switch button[aria-pressed="true"]{background:var(--accent, #2BA8A2);color:#fff;border-color:transparent}
